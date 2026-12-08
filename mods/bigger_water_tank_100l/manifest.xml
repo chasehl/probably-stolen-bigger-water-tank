@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>bigger_water_tank_100l</ID>
+  <Name>更大的储水罐（100 L）</Name>
+  <Author>Local Mod</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>使用废金属或金属锭可将储水罐升级至最多 100 L。新罐仍从 20 L 起步。禁用后，后续升级恢复原版 50 L 上限，已保存的扩容保留在物品上。</Description>
+  <GameVersions>
+    <Version>0.46D</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>BiggerWaterTank.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>

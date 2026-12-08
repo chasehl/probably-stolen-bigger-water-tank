@@ -6,7 +6,7 @@
 
 ## 使用与验证
 
-订阅工坊条目后，启动游戏，在主菜单的「模组」里启用本 Mod，随后重启。也可以将构建生成的 `bigger_water_tank_100l` 文件夹复制到游戏的 `Mods` 目录后启用。
+订阅工坊条目后，启动游戏，在主菜单的「模组」里启用本 Mod，随后重启。手动安装时，下载仓库后将 [mods/bigger_water_tank_100l](mods/bigger_water_tank_100l) 整个文件夹复制到游戏的 `Mods` 目录，再启用并重启。
 
 在独立测试存档中，对一只 50 L 的自有储水罐使用一份废金属，确认容量涨到 52 L。再用废金属或金属锭升级至 100 L，确认两种材料都无法继续扩容。实际注水超过 50 L，再加满到 100 L。保存并重进，确认容量和水量可读回。
 
@@ -20,6 +20,6 @@
 .\build.ps1 -GameDir 'C:\path\to\Probably Stolen'
 ```
 
-安装文件生成在 `build\bigger_water_tank_100l`。Mod 使用官方 `IMod` 启停入口和游戏自带的 Harmony，修改储水罐升级资格判断及容量封顶两处逻辑。
+源码、构建脚本和源清单位于仓库根目录。脚本默认把 DLL 和清单写入 `mods\bigger_water_tank_100l`，也可通过 `-OutputDir` 指定其他位置。Mod 使用官方 `IMod` 启停入口和游戏自带的 Harmony，修改储水罐升级资格判断及容量封顶两处逻辑。
 
 [官方 Mod 制作指南](https://github.com/dragonpan2/probably-stolen-modding/blob/main/ModdingGuide.zh-CN.md)

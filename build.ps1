@@ -1,7 +1,7 @@
 param(
     [Parameter(Mandatory = $true)]
     [string] $GameDir,
-    [string] $OutputDir = (Join-Path $PSScriptRoot 'build\bigger_water_tank_100l')
+    [string] $OutputDir = (Join-Path $PSScriptRoot 'mods\bigger_water_tank_100l')
 )
 
 $ErrorActionPreference = 'Stop'
